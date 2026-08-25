@@ -1,0 +1,65 @@
+# ─── Secrets & private data (NEVER commit) ─────────────────────
+.streamlit/secrets.toml
+secrets.*.toml
+*.env
+users.json
+
+# ─── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Python bytecode & caches ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# ─── Distribution / packaging ──────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ─── Streamlit runtime artifacts ───────────────────────────────
+.streamlit/cache/
+.streamlit/logs/
+
+# ─── Logs & test coverage ──────────────────────────────────────
+*.log
+pip-log.txt
+.coverage
+htmlcov/
+
+# ─── Jupyter Notebook checkpoints ──────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Databases / local data dumps ──────────────────────────────
+*.db
+*.sqlite3
+
+# NOTE: sample_health_data.csv and sample_health_data_1year.csv are
+# intentional test fixtures and SHOULD be committed — do not ignore *.csv.
+
+# ─── Office temp/lock files ────────────────────────────────────
+~$*
+*.tmp
+
+# ─── IDE / editor folders ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.sublime-workspace
+.sublime-project
+
+# ─── OS junk files ─────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
